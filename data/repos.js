@@ -66,7 +66,7 @@ window.PORTFOLIO_REPOS = {
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "pushed_at": "2026-11-23T10:40:17Z"
+      "pushed_at": "2026-11-30T14:59:05Z"
     }
   ]
 };
