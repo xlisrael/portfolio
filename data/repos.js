@@ -62,7 +62,7 @@ window.PORTFOLIO_REPOS = {
       "description": "",
       "url": "https://github.com/xlisrael/OIBSIP",
       "homepage": "",
-      "language": "JavaScript",
+      "language": "CSS",
       "stars": 0,
       "forks": 0,
       "topics": [],
